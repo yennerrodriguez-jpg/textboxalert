@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Black Screen Text Box</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background: black;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .overlay {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+      width: 100%;
+    }
+
+    .textbox {
+      background: #111;
+      border: 2px solid #444;
+      border-radius: 8px;
+      padding: 20px;
+      width: 70%;
+      max-width: 800px;
+      color: white;
+      box-shadow: 0 0 20px rgba(0,0,0,0.8);
+    }
+
+    h1 {
+      color: red;
+      margin-top: 0;
+    }
+
+    .content {
+      margin-top: 10px;
+      min-height: 150px;
+      border: 1px dashed #555;
+      padding: 10px;
+    }
+
+    .content[contenteditable="true"]:focus {
+      outline: none;
+      border-color: red;
+    }
+
+    .hint {
+      color: #888;
+      font-size: 0.9em;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay">
+    <div class="textbox">
+      <h1>Red Heading</h1>
+<br>Helllo Yenner Here...
+    
+      <div class="content">
+       This is my websites first text based message<br>
+      </div>
+
+      
+    </div>
+  </div>
+  <script>
+    // Alert message from Yenner
+    alert("A message from Yenner");
+  </script>
+</body>
+</html>
